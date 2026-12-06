@@ -33,7 +33,7 @@
 | Nov 2026 | 87 |
 | Dec 2026 | 32 |
 
-1,119 contributions over 371 days (2025-11-30 to 2026-12-05) ·
+1,119 contributions over 365 days (2025-12-07 to 2026-12-06) ·
 203 days with a commit · longest streak **16** days ·
 busiest day **2026-10-19** with **83** ·
 average on an active day **5.5** · 23 public repos
