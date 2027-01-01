@@ -5,9 +5,9 @@
 
 <a href="https://www.anubhavmalik.com"><img src="./cards/build.svg" width="32.5%" alt="Build"></a> <a href="https://www.anubhavmalik.com"><img src="./cards/scale.svg" width="32.5%" alt="Scale"></a> <a href="https://github.com/malikanubhav?tab=repositories"><img src="./cards/ship.svg" width="32.5%" alt="Ship"></a>
 
-<img src="./cards/activity.svg" width="100%" alt="1,255 contributions in the last year, longest streak 16 days">
+<img src="./cards/activity.svg" width="100%" alt="1,347 contributions in the last year, longest streak 16 days">
 
-<img src="./cards/heatmap.svg" width="100%" alt="Contribution graph: 1,255 contributions in the last year">
+<img src="./cards/heatmap.svg" width="100%" alt="Contribution graph: 1,347 contributions in the last year">
 
 <a href="https://github.com/malikanubhav/actron"><img src="./cards/repo-actron.svg" width="32.5%" alt="Actron"></a> <a href="https://github.com/malikanubhav/rishikeshin"><img src="./cards/repo-rishikeshin.svg" width="32.5%" alt="rishikeshin"></a> <a href="https://github.com/malikanubhav/Filmflix"><img src="./cards/repo-filmflix.svg" width="32.5%" alt="Filmflix"></a>
 <!-- cards:end -->
@@ -20,7 +20,6 @@
 
 | Month | Contributions |
 |---|---|
-| Jan 2026 | 159 |
 | Feb 2026 | 106 |
 | Mar 2026 | 85 |
 | Apr 2026 | 110 |
@@ -31,12 +30,13 @@
 | Sep 2026 | 103 |
 | Oct 2026 | 264 |
 | Nov 2026 | 116 |
-| Dec 2026 | 59 |
+| Dec 2026 | 151 |
+| Jan 2027 | 0 |
 
-1,255 contributions over 369 days (2025-12-28 to 2026-12-31) ·
+1,347 contributions over 370 days (2025-12-28 to 2027-01-01) ·
 214 days with a commit · longest streak **16** days ·
-busiest day **2026-10-19** with **83** ·
-average on an active day **5.9** · 23 public repos
+busiest day **2026-12-31** with **96** ·
+average on an active day **6.3** · 23 public repos
 
 </details>
 <!-- numbers:end -->
